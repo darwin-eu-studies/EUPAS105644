@@ -1,0 +1,30 @@
+concept.CONCEPT_ID,concept.CONCEPT_NAME,concept.CONCEPT_CODE,concept.DOMAIN_ID,concept.VOCABULARY_ID,concept.CONCEPT_CLASS_ID,flavours.wide,flavours.narrow,flavours.prevalent
+434016,"Nondependent opioid abuse, continuous",191912005,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+435798,"Nondependent opioid abuse, episodic",191913000,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+438120,Opioid dependence,75544000,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+438130,Opioid abuse,5602001,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+440379,Episodic opioid dependence,191820008,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+440693,Continuous opioid dependence,191819002,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4099809,Combined opioid with other drug dependence,191865004,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4099935,Nondependent opioid abuse,191909007,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4102817,"Combined opioid with other drug dependence, continuous",191867007,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4103413,"Combined opioid with other drug dependence, episodic",191868002,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4138193,Fentanyl dependence,426001001,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4332883,Methadone dependence,231478008,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4332990,Opium dependence,231480002,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4333676,Heroin dependence,231477003,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+4338027,Morphine dependence,231479000,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+37016268,Opioid-induced mood disorder due to opioid abuse,2.89E+14,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+37018689,Opioid-induced mood disorder due to opioid dependence,2.89E+14,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+37110407,Opioid dependence with current use,724653003,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+37398751,Opioid analgesic dependence,1.05E+15,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+42872387,"Opioid dependence, on agonist therapy",1.08E+12,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+44782731,Intravenous nondependent opioid abuse,1.45E+14,Condition,SNOMED,Clinical Finding,TRUE,TRUE,TRUE
+2108850,Patient counseled regarding psychosocial and pharmacologic treatment options for opioid addiction (SUD),4306F,Observation,CPT4,CPT4,TRUE,TRUE,TRUE
+2618195,Opioid addiction treatment program,HG,Observation,HCPCS,HCPCS Modifier,TRUE,TRUE,TRUE
+37207437,Opioid dependence service,2.40E+13,Observation,SNOMED,Qualifier Value,TRUE,TRUE,TRUE
+42628327,Opioid addiction treatment program,HG,Observation,CPT4,CPT4,TRUE,TRUE,TRUE
+40217323,"Office-based treatment for opioid use disorder, including care coordination, individual therapy and group therapy and counseling; each additional 30 minutes beyond the first 120 minutes (list separately in addition to code for primary procedure)",G2088,Procedure,HCPCS,HCPCS,TRUE,TRUE,TRUE
+40217324,"Office-based treatment for opioid use disorder, including care coordination, individual therapy and group therapy and counseling; at least 60 minutes in a subsequent calendar month",G2087,Procedure,HCPCS,HCPCS,TRUE,TRUE,TRUE
+40217325,"Office-based treatment for opioid use disorder, including development of the treatment plan, care coordination, individual therapy and group therapy and counseling; at least 70 minutes in the first calendar month",G2086,Procedure,HCPCS,HCPCS,TRUE,TRUE,TRUE
+44789594,Opiate dependence detoxification,2.05E+14,Procedure,SNOMED,Procedure,TRUE,TRUE,TRUE

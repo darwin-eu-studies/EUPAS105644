@@ -1,0 +1,73 @@
+concept_id,concept_name,domain_id,concept_class_id,vocabulary_id,found_from
+4170819,Alfentanil overdose,condition,clinical finding,snomed,From initial search
+4170820,Accidental alfentanil overdose,condition,clinical finding,snomed,From initial search
+4166636,Intentional alfentanil overdose,condition,clinical finding,snomed,From initial search
+4166637,Alfentanil overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4170686,Buprenorphine overdose,condition,clinical finding,snomed,From initial search
+4166628,Intentional buprenorphine overdose,condition,clinical finding,snomed,From initial search
+4173535,Accidental buprenorphine overdose,condition,clinical finding,snomed,From initial search
+4173536,Buprenorphine overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4055126,Intentional dihydrocodeine overdose,condition,clinical finding,snomed,From initial search
+4170688,Accidental overdose by dihydrocodeine,condition,clinical finding,snomed,From initial search
+4172239,Overdose of codeine of undetermined intent,condition,clinical finding,snomed,From initial search
+4172241,Overdose of dihydrocodeine,condition,clinical finding,snomed,From initial search
+4166629,Overdose of codeine,condition,clinical finding,snomed,From initial search
+4166630,Intentional overdose by codeine,condition,clinical finding,snomed,From initial search
+4173537,Accidental overdose by codeine,condition,clinical finding,snomed,From initial search
+4173538,Overdose of dihydrocodeine of undetermined intent,condition,clinical finding,snomed,From initial search
+4172235,Accidental dextromoramide overdose,condition,clinical finding,snomed,From initial search
+4172236,Intentional dextromoramide overdose,condition,clinical finding,snomed,From initial search
+4173531,Dextromoramide overdose,condition,clinical finding,snomed,From initial search
+4173532,Dextromoramide overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4170674,Acetaminophen and dextropropoxyphene overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4170680,Dextropropoxyphene overdose,condition,clinical finding,snomed,From initial search
+4170681,Intentional dextropropoxyphene overdose,condition,clinical finding,snomed,From initial search
+4170682,Dextropropoxyphene overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4172119,Accidental acetaminophen and dextropropoxyphene overdose,condition,clinical finding,snomed,From initial search
+4172120,Intentional acetaminophen and dextropropoxyphene overdose,condition,clinical finding,snomed,From initial search
+4172237,Accidental dextropropoxyphene overdose,condition,clinical finding,snomed,From initial search
+4166501,Acetaminophen and dextropropoxyphene overdose,condition,clinical finding,snomed,From initial search
+4170821,Fentanyl overdose,condition,clinical finding,snomed,From initial search
+4172243,Accidental fentanyl overdose,condition,clinical finding,snomed,From initial search
+4172244,Fentanyl overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4173541,Intentional fentanyl overdose,condition,clinical finding,snomed,From initial search
+4170825,Meptazinol overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4172246,Intentional meptazinol overdose,condition,clinical finding,snomed,From initial search
+4166640,Meptazinol overdose,condition,clinical finding,snomed,From initial search
+4175083,Accidental meptazinol overdose,condition,clinical finding,snomed,From initial search
+4055127,Intentional methadone overdose,condition,clinical finding,snomed,From initial search
+4170683,Methadone overdose,condition,clinical finding,snomed,From initial search
+4172123,Methadone analog overdose,condition,clinical finding,snomed,From initial search
+4172238,Methadone overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4166627,Accidental methadone overdose,condition,clinical finding,snomed,From initial search
+4054782,Intentional diamorphine overdose,condition,clinical finding,snomed,From initial search
+4166633,Morphine overdose,condition,clinical finding,snomed,From initial search
+4166634,Intentional morphine overdose,condition,clinical finding,snomed,From initial search
+4166635,Morphine overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4173540,Accidental morphine overdose,condition,clinical finding,snomed,From initial search
+4170817,Nalbuphine overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4172242,Intentional nalbuphine overdose,condition,clinical finding,snomed,From initial search
+4166632,Accidental nalbuphine overdose,condition,clinical finding,snomed,From initial search
+4173539,Nalbuphine overdose,condition,clinical finding,snomed,From initial search
+4170677,Intentional pentazocine overdose,condition,clinical finding,snomed,From initial search
+4172122,Pentazocine overdose,condition,clinical finding,snomed,From initial search
+4166624,Accidental pentazocine overdose,condition,clinical finding,snomed,From initial search
+4173528,Pentazocine overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4170678,Intentional phenazocine overdose,condition,clinical finding,snomed,From initial search
+4170679,Phenazocine overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4173529,Phenazocine overdose,condition,clinical finding,snomed,From initial search
+4173530,Accidental phenazocine overdose,condition,clinical finding,snomed,From initial search
+4170824,Intentional phenoperidine overdose,condition,clinical finding,snomed,From initial search
+4172245,Accidental phenoperidine overdose,condition,clinical finding,snomed,From initial search
+4166639,Phenoperidine overdose,condition,clinical finding,snomed,From initial search
+4175082,Phenoperidine overdose of undetermined intent,condition,clinical finding,snomed,From initial search
+4053782,Overdose of opiate,condition,clinical finding,snomed,From initial search
+4055058,Intentional non-opiate analgesic overdose,condition,clinical finding,snomed,From initial search
+4055125,Intentional opiate analgesic overdose,condition,clinical finding,snomed,From initial search
+4170676,Overdose of non-opiate analgesics of undetermined intent,condition,clinical finding,snomed,From initial search
+4170827,Overdose of opiate analgesic of undetermined intent,condition,clinical finding,snomed,From initial search
+4177777,Opiate antagonist overdose,condition,clinical finding,snomed,From initial search
+4178410,Accidental overdose of opiate,condition,clinical finding,snomed,From initial search
+4166623,Accidental overdose of non-opiate analgesics,condition,clinical finding,snomed,From initial search
+4170685,Morphinan opioid overdose,condition,clinical finding,snomed,From initial search
+4166499,Overdose of nonopioid analgesic,condition,clinical finding,snomed,From initial search
